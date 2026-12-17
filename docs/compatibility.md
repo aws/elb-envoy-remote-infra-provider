@@ -6,6 +6,7 @@ The following table lists the versions this controller release supports.
 
 | Controller | Envoy Gateway | Envoy Proxy | Gateway API | Kubernetes |
 |------------|---------------|-------------------------------------|-------------|------------|
+| v1.0.1 | v1.10 | 1.40 | v1.6.1 | v1.34, v1.35, v1.36, v1.37 |
 | v1.0.0 | v1.10 | 1.40 | v1.6.1 | v1.34, v1.35, v1.36, v1.37 |
 
 - **Envoy Gateway:** the version this controller release is built and tested against. Envoy Gateway must be configured as a remote infrastructure provider (`infrastructure.type: Remote`).
